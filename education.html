@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+
+    <title>Portfolio Website</title>
+  </head>
+  <body>
+    <header>
+      <a href="profil.jpg" class="logo">Arya</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="skills.html">Skills</a>
+        <a href="education.html" class="active">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <section class="education">
+      <h1 class="section-title reveal">My <span>Education</span></h1>
+      <div class="timeline">
+        <div class="timeline-item card reveal">
+          <h3>Universitas Diponegoro</h3>
+          <h4>S1 Teknik Informatika</h4>
+          <span>2026 - Sekarang</span>
+          <p>
+            Fokus mempelajari pengembangan web, struktur data, dan
+            pengembangan aplikasi modern. Aktif dalam organisasi dan beberapa
+            proyek mini berbasis web.
+          </p>
+        </div>
+
+        <div class="timeline-item card reveal">
+          <h3>SMK Negeri 2 Magelang</h3>
+          <h4>Rekayasa Perangkat Lunak</h4>
+          <span>2024 - 2027</span>
+          <p>
+            Mempelajari dasar-dasar pemrograman, desain UI, dan pengelolaan
+            basis data. Mengikuti lomba-lomba IT dan membuat beberapa projek
+            website statis dan dinamis.
+          </p>
+        </div>
+
+        <div class="timeline-item card reveal">
+          <h3>SMP Negeri 3 Magelang</h3>
+          <h4>Pelajar</h4>
+          <span>2017 - 2020</span>
+          <p>
+            Mulai tertarik dengan dunia teknologi dan desain. Sering mengikuti
+            kegiatan ekstrakurikuler yang berhubungan dengan komputer.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // Scroll reveal sederhana
+      const revealElements = document.querySelectorAll(".reveal");
+
+      function handleScrollReveal() {
+        const triggerBottom = window.innerHeight * 0.85;
+
+        revealElements.forEach((el) => {
+          const boxTop = el.getBoundingClientRect().top;
+          if (boxTop < triggerBottom) {
+            el.classList.add("show");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", handleScrollReveal);
+      window.addEventListener("load", handleScrollReveal);
+    </script>
+  </body>
+</html>
